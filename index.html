@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>90-Minute Session with Dr. Amruta (MBBS) | Post-Pregnancy Weight Loss in Kannada & English</title>
+<meta name="description" content="Reclaim your agility, energy and confidence after pregnancy - without starving or strange diet charts. Doctor-led 90-minute session in simple Kannada & English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@600;700;800&family=Noto+Sans+Kannada:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* Exact palette of Dr. Kishan's LP */
+    --background:#FCFEFF;
+    --surface:#FFFFFF;
+    --surface-2:#F2F8FC;
+    --hero-top:#F9FCFE;
+    --hero-bottom:#EDF7FB;
+    --ink:#031222;
+    --ink-soft:#414F5D;
+    --muted:#576574;
+    --primary:#003D76;          /* CTA navy (same as Dr. Kishan's buttons) */
+    --primary-fg:#FCFCFC;
+    --secondary:#ECF3F8;
+    --teal:#10A6AD;
+    --teal-ink:#0B7F85;         /* teal dark enough for text */
+    --warm:#F98F3A;
+    --trust:#329D5A;
+    --border:#DEE6EC;
+    --grid:#C4D8E6;             /* grid box lines */
+    --radius:16px;              /* Kishan --radius:1rem */
+    --shadow-soft:0 1px 2px #0f172a0a,0 8px 24px #0f172a0f;
+    --shadow-elevated:0 4px 12px #0f172a0f,0 24px 60px #0f172a1a;
+    --shadow-glow:0 20px 60px -10px rgba(0,61,118,.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Plus Jakarta Sans","Noto Sans Kannada",system-ui,sans-serif;
+    color:var(--ink-soft);background:var(--background);
+    line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:86px;
+  }
+  .kn{font-family:"Noto Sans Kannada","Plus Jakarta Sans",sans-serif}
+
+  /* ---------- Background: grid boxes moving DOWN (Kriti-style graph paper) ---------- */
+  .grid-bg{
+    position:fixed;inset:0;z-index:-1;pointer-events:none;
+    background-color:var(--hero-top);
+    background-image:
+      linear-gradient(var(--grid) 1px,transparent 1px),
+      linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+    background-size:40px 40px;
+    animation:gridDown 1.8s linear infinite;
+  }
+  .grid-bg::after{ /* Dr. Kishan's hero glow: teal top-right, warm bottom-left */
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(60% 50% at 85% 0%,rgba(16,166,173,.18),transparent 65%),
+      radial-gradient(50% 45% at 0% 100%,rgba(249,143,58,.14),transparent 65%);
+  }
+  @keyframes gridDown{from{background-position:0 0,0 0}to{background-position:0 40px,0 40px}}
+
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+  /* ---------- CTA buttons: Dr. Kishan navy ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    border:0;border-radius:16px;cursor:pointer;text-decoration:none;
+    font:700 17px/1.3 inherit;font-family:inherit;color:var(--primary-fg);
+    background:var(--primary);box-shadow:var(--shadow-glow);
+    transition:transform .15s ease,opacity .15s ease;
+  }
+  .btn:hover{opacity:.95;transform:translateY(-2px)}
+  .btn .arr{transition:transform .2s}
+  .btn:hover .arr{transform:translateX(4px)}
+  .btn-xl{width:100%;padding:19px 24px;font-size:18px;animation:pulse 2.2s ease-in-out infinite}
+  @keyframes pulse{
+    0%,100%{box-shadow:var(--shadow-glow),0 0 0 0 rgba(0,61,118,.35)}
+    55%{box-shadow:var(--shadow-glow),0 0 0 12px rgba(0,61,118,0)}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{padding:34px 0 16px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;grid-template-areas:"h1 photo" "lead photo" "card photo" "cta photo";
+    column-gap:48px;align-items:start}
+  /* white see-through layer behind the hero so it stands out from the moving grid */
+  .hero-panel{
+    max-width:1180px;margin:0 auto;padding:40px 40px 36px;
+    background:rgba(255,255,255,.78);
+    -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);
+    border:1px solid rgba(255,255,255,.95);border-radius:32px;
+    box-shadow:0 30px 70px -30px rgba(0,61,118,.28),inset 0 1px 0 #fff;
+  }
+  .hero-panel .wrap{padding:0}
+  h1{grid-area:h1}
+  .lead{grid-area:lead}
+  .card{grid-area:card}
+  .cta-zone{grid-area:cta}
+  .side{grid-area:photo;align-self:start;position:sticky;top:24px}
+  .photo{position:relative}
+
+  /* event details card (follows the Gemini layout: date & time, duration, language, food style) */
+  .details{margin-top:16px;display:grid;gap:10px}
+  .drow{display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--border);
+    border-radius:16px;padding:12px 16px;box-shadow:var(--shadow-soft)}
+  .drow .em{font-size:24px;line-height:1;flex:none;width:30px;text-align:center}
+  .drow small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--teal-ink)}
+  .drow b{display:block;color:var(--ink);font-size:16.5px;line-height:1.3}
+  .drow.hot{background:#FFF6C7;border-color:#F3DC6B}
+  .drow.hot b{color:var(--primary);font-size:18px}
+
+  /* ---------- Full-width eyebrow bar (Kriti-style, in Dr. Kishan's navy → teal) ---------- */
+  .topbar{
+    background:linear-gradient(135deg,var(--primary) 0%,#0A5E8F 55%,var(--teal) 100%);
+    color:#fff;text-align:center;padding:14px 16px;font-weight:600;font-size:clamp(15px,1.9vw,24px);line-height:1.35;
+    box-shadow:0 6px 20px -8px rgba(0,61,118,.5)
+  }
+  .topbar b{font-weight:800}
+  .topbar .kn{font-weight:700;color:#FFD9A8}   /* warm accent from Kishan's --warm, lightened for navy */
+  .topbar .star{color:#9FE6EA;font-weight:800}
+
+  h1{margin-top:6px;color:var(--ink);font-weight:800;font-size:clamp(30px,4.4vw,48px);
+    line-height:1.13;letter-spacing:-.02em}
+  h1 .hl-teal{color:var(--teal-ink)}
+  /* yellow highlighter-marker stroke */
+  h1 .hl-navy{color:var(--ink);padding:0 4px;margin:0 -2px;border-radius:6px 3px 7px 4px;
+    -webkit-box-decoration-break:clone;box-decoration-break:clone;
+    background:linear-gradient(100deg,rgba(255,226,64,.0) 0%,rgba(255,226,64,.85) 2%,rgba(255,221,51,.75) 60%,rgba(255,226,64,.9) 98%,rgba(255,226,64,0) 100%);
+    background-size:100% 78%;background-position:0 70%;background-repeat:no-repeat}
+  .lead{margin-top:18px;font-size:18.5px;color:var(--ink-soft);max-width:560px}
+  .lead u{text-decoration:none;color:var(--ink);font-weight:700;
+    background:linear-gradient(transparent 62%,rgba(249,143,58,.28) 62%)}
+
+  /* ---------- Hero photo stage: cut-out + short "pressure" bubbles ---------- */
+  .photo{
+    border-radius:28px;overflow:hidden;
+    background:
+      radial-gradient(70% 60% at 50% 55%,#fff 0%,rgba(255,255,255,.55) 45%,transparent 75%),
+      linear-gradient(180deg,#EAF5FA,#DCEFF6);
+    border:1px solid var(--border);box-shadow:var(--shadow-elevated);
+    aspect-ratio:1/1.02;
+  }
+  .photo img{position:absolute;left:50%;bottom:0;width:86%;transform:translateX(-50%);display:block;height:auto}
+  .bubble{
+    position:absolute;z-index:2;background:#fff;color:var(--primary);font-weight:800;
+    font-size:clamp(13px,1.35vw,17px);padding:9px 15px;border-radius:999px;white-space:nowrap;
+    border:1.5px solid #CFE3EE;box-shadow:0 10px 24px -10px rgba(0,61,118,.45);
+    opacity:0;animation:pop .45s cubic-bezier(.3,1.6,.5,1) forwards,bob 3.2s ease-in-out infinite;
+  }
+  .bubble::after{content:"";position:absolute;width:12px;height:12px;background:#fff;border:1.5px solid #CFE3EE;
+    border-top:0;border-left:0;transform:rotate(45deg);bottom:-7px}
+  .bubble.r::after{left:22px;transform:rotate(45deg)}
+  .bubble.l::after{right:22px;transform:rotate(45deg)}
+  .bubble .x{color:#E62C2C;margin-right:4px}
+  .b1{left:5%;top:7%;animation-delay:.6s,1.05s}
+  .b2{right:5%;top:12%;animation-delay:1.1s,1.55s}
+  .b3{left:3%;top:31%;animation-delay:1.6s,2.05s}
+  .b4{right:3%;top:36%;animation-delay:2.1s,2.55s}
+  @keyframes pop{from{opacity:0;transform:scale(.6) translateY(10px)}to{opacity:1;transform:none}}
+  @keyframes bob{0%,100%{translate:0 0}50%{translate:0 -6px}}
+  .photo .tag{
+    position:absolute;z-index:3;left:24px;bottom:24px;background:var(--surface);border-radius:14px;padding:10px 14px;
+    box-shadow:var(--shadow-elevated);display:flex;gap:10px;align-items:center
+  }
+  .photo .tag b{color:var(--ink);font-size:14.5px;display:block;line-height:1.2}
+  .photo .tag small{color:var(--muted);font-size:12px}
+  .photo .tag .dot{padding:8px 11px;border-radius:10px;background:var(--primary);color:#fff;display:grid;place-items:center;font-family:'Poppins',sans-serif;font-weight:800;font-size:15px;letter-spacing:.06em;line-height:1;box-shadow:0 0 0 2px #fff,0 0 0 4px var(--teal)}
+
+  /* ---------- Feature card ---------- */
+  .card{
+    margin-top:24px;background:var(--surface);border:1px solid var(--border);border-radius:24px;
+    padding:20px 22px 8px;box-shadow:var(--shadow-soft)
+  }
+  .card-head{display:flex;justify-content:space-between;align-items:center;gap:12px;
+    padding-bottom:12px;border-bottom:1px solid var(--border)}
+  .card-head h2{font-size:19px;line-height:1.45;color:var(--primary);font-weight:700}
+  .card-head h2 .pill6{color:var(--ink);font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;
+    background:linear-gradient(transparent 58%,rgba(255,221,51,.8) 58%);padding:0 2px}
+  .ticks .emo{flex:none;width:34px;height:34px;border-radius:10px;background:var(--surface-2);
+    display:grid;place-items:center;font-size:19px;line-height:1}
+  .lang{font-size:12px;font-weight:700;color:var(--teal-ink);background:var(--secondary);padding:5px 10px;border-radius:999px;white-space:nowrap}
+  .ticks{list-style:none}
+  .ticks li{display:flex;gap:14px;padding:15px 0;border-bottom:1px solid var(--surface-2);font-size:16px}
+  .ticks li:last-child{border-bottom:0}
+  .ticks .ck{flex:none;width:26px;height:26px;border-radius:50%;margin-top:2px;
+    background:var(--trust);display:grid;place-items:center}
+  .ticks .ck svg{width:14px;height:14px}
+  .ticks b{color:var(--ink)}
+  .ticks .hl{color:var(--teal-ink)}
+
+  .cta-zone{margin-top:22px}
+  .when{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-bottom:12px;padding:12px 14px;
+    background:#FFF6C7;border:1.5px solid #F3DC6B;border-radius:14px;color:var(--ink);font-weight:800;font-size:16.5px;text-align:center}
+  .when span{white-space:nowrap}
+  .event{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+  .ev{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--border);
+    border-radius:14px;padding:10px 12px;box-shadow:var(--shadow-soft)}
+  .ev svg{width:22px;height:22px;color:var(--teal-ink);flex:none}
+  .ev small{display:block;font-size:11.5px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+  .ev b{display:block;color:var(--ink);font-size:15px;line-height:1.25}
+  .ev.price{background:#FFF6C7;border-color:#F3DC6B}
+  .ev.price b{color:var(--primary);font-size:17px}
+  .trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:14px;color:var(--muted)}
+  .trust span{display:inline-flex;align-items:center;gap:7px}
+  .trust span::before{content:"✓";font-weight:800;color:var(--trust)}
+  .trust span:first-child{color:var(--ink);font-weight:700}
+
+  /* ---------- Meet your doctor ---------- */
+  .doctor{padding:20px 0 30px}
+  .doc-panel{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start;
+    background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);
+    border:1px solid #fff;border-radius:32px;padding:40px;box-shadow:0 30px 70px -30px rgba(0,61,118,.28)}
+  .doc-photo{position:sticky;top:24px}
+  .doc-photo img{display:block;width:100%;height:auto;border-radius:24px;box-shadow:var(--shadow-elevated)}
+  .doc-badge{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(255,255,255,.95);border-radius:16px;
+    padding:12px 16px;box-shadow:var(--shadow-elevated)}
+  .doc-badge b{display:block;color:var(--ink);font-size:17px}
+  .doc-badge small{color:var(--teal-ink);font-weight:700;font-size:13px}
+  .sec-tag{display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--teal-ink);background:var(--secondary);padding:7px 14px;border-radius:999px}
+  .sec-title{margin-top:14px;color:var(--ink);font-weight:800;font-size:clamp(24px,2.8vw,34px);line-height:1.2;letter-spacing:-.01em}
+  .story{margin-top:22px}
+  .story h3{color:var(--primary);font-size:21px;font-weight:700;margin-bottom:8px}
+  .story p{margin-top:12px;font-size:16.5px;line-height:1.75;color:var(--ink-soft)}
+  .story b{color:var(--ink)}
+  .story q{font-weight:700;color:var(--primary);quotes:"“" "”"}
+  .story .mark{background:linear-gradient(transparent 55%,rgba(255,221,51,.8) 55%);padding:0 2px}
+  .story .sign{font-weight:700;color:var(--ink)}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+  .stat{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:14px;box-shadow:var(--shadow-soft)}
+  .stat .em{font-size:22px}
+  .stat b{display:block;margin-top:6px;color:var(--primary);font-size:18px;font-weight:800}
+  .stat small{color:var(--muted);font-size:13px;line-height:1.35;display:block}
+  .note{margin-top:18px;font-size:13px;line-height:1.6;color:var(--muted);background:var(--surface-2);
+    border-left:3px solid var(--teal);padding:10px 14px;border-radius:0 10px 10px 0}
+  .doc-cta{margin-top:22px;padding:17px 28px;font-size:17px}
+
+
+  /* date & time font + alarm-clock ring */
+  .dt{font-family:'Poppins','Plus Jakarta Sans',sans-serif;font-style:normal;font-weight:700;letter-spacing:.01em}
+  .sticky .dt{color:var(--primary)}
+  .alarm{display:inline-block;font-style:normal;transform-origin:50% 60%}
+  .alarm.ring{animation:ring 1.1s ease-in-out}
+  @keyframes ring{
+    0%,100%{transform:rotate(0) scale(1)}
+    8%{transform:rotate(-22deg) scale(1.25)}16%{transform:rotate(20deg) scale(1.25)}
+    24%{transform:rotate(-20deg) scale(1.25)}32%{transform:rotate(18deg) scale(1.25)}
+    40%{transform:rotate(-16deg) scale(1.2)}48%{transform:rotate(14deg) scale(1.2)}
+    56%{transform:rotate(-10deg) scale(1.15)}64%{transform:rotate(8deg) scale(1.1)}
+    72%{transform:rotate(-5deg)}80%{transform:rotate(3deg)}
+  }
+
+  /* ---------- Shared section shell ---------- */
+  .sec{padding:18px 0}
+  .sec-panel{background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);
+    border:1px solid #fff;border-radius:32px;padding:44px 40px;box-shadow:0 30px 70px -30px rgba(0,61,118,.28)}
+  .sec-head{text-align:center;max-width:760px;margin:0 auto 28px}
+  .sec-head .sec-title{margin-top:12px}
+  .sec-sub{margin-top:12px;font-size:17px;color:var(--ink-soft)}
+  .sec-cta{text-align:center;margin-top:28px}
+  .sec-btn{padding:17px 30px;font-size:17px}
+
+  /* reality check */
+  .myths{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .myth{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:22px;box-shadow:var(--shadow-soft)}
+  .tag-x,.tag-ok{display:inline-block;font-size:12.5px;font-weight:800;padding:5px 11px;border-radius:999px}
+  .tag-x{color:#B42323;background:#FDECEC}
+  .tag-ok{color:#22764A;background:#E6F6EE;margin-top:14px}
+  .myth .quote{margin-top:10px;color:var(--ink);font-size:19px;font-weight:800;line-height:1.35;padding-bottom:14px;border-bottom:1px dashed var(--border)}
+  .myth p:last-child{margin-top:8px;font-size:15.5px}
+
+  /* why this workshop */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .step{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:22px;box-shadow:var(--shadow-soft)}
+  .num{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--secondary);
+    color:var(--primary);font-weight:800;font-size:17px}
+  .step:nth-child(even) .num{background:#E7F6F7;color:var(--teal-ink)}
+  .step h3{margin-top:14px;color:var(--ink);font-size:18px;line-height:1.3}
+  .step p{margin-top:8px;font-size:15px}
+  .step-top{display:flex;align-items:center;justify-content:space-between}
+  .step-emo{font-size:30px;line-height:1}
+  .step .step-kn-t{margin-top:2px;color:var(--teal-ink);font-weight:700;font-size:16px}
+  .step .step-kn{color:var(--muted);border-top:1px dashed var(--border);padding-top:8px}
+
+  /* bonus */
+  .bonus{display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center;max-width:900px;margin:0 auto;
+    background:linear-gradient(135deg,#FFFBEA,#FFF6C7);border:1.5px dashed #E9C93F;border-radius:24px;padding:26px}
+  .bonus-ico{font-size:54px;line-height:1}
+  .bonus-lbl{font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-ink)}
+  .bonus h3{margin-top:4px;color:var(--ink);font-size:22px;line-height:1.25}
+  .bonus p{margin-top:8px;font-size:16px}
+  .bonus-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .bonus-chips span{background:#fff;border:1px solid #F0DE8A;border-radius:999px;padding:5px 11px;font-size:13.5px;font-weight:600;color:var(--ink)}
+  .bonus-price{text-align:center;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:var(--shadow-soft);min-width:160px}
+  .bonus-price small{display:block;font-size:12.5px;color:var(--muted);font-weight:600}
+  .bonus-price s{display:block;font-size:20px;color:var(--muted);font-weight:700}
+  .bonus-price b{display:block;font-size:30px;color:var(--trust);font-weight:800;line-height:1.1}
+
+  /* FAQ */
+  .faq-panel{background:linear-gradient(160deg,var(--primary),#062B52);border-radius:32px;padding:44px 40px;color:#DCE8F3;
+    box-shadow:0 30px 70px -30px rgba(0,61,118,.5)}
+  .faq-panel .sec-title{color:#fff}
+  .faq-panel .sec-sub{color:#B9CCDE}
+  .sec-tag.dark{background:rgba(255,255,255,.12);color:#9FE6EA}
+  .faqs{max-width:820px;margin:0 auto;display:grid;gap:12px}
+  .faqs details{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:0 20px}
+  .faqs summary{list-style:none;cursor:pointer;padding:18px 34px 18px 0;color:#fff;font-weight:700;font-size:17px;position:relative}
+  .faqs summary::-webkit-details-marker{display:none}
+  .faqs summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:24px;color:#9FE6EA;font-weight:600}
+  .faqs details[open] summary::after{content:"−"}
+  .faqs details p{padding:0 0 18px;font-size:15.5px;line-height:1.65;color:#DCE8F3}
+
+  /* final CTA */
+  .final{text-align:center;background:rgba(255,255,255,.9);border:1px solid #fff;border-radius:32px;padding:44px 40px;
+    box-shadow:0 30px 70px -30px rgba(0,61,118,.28);max-width:860px;margin:0 auto}
+  .final h2{color:var(--ink);font-size:clamp(26px,3vw,36px);font-weight:800}
+  .final p{margin-top:10px;font-size:18px;color:var(--primary);font-weight:700}
+  .final .when{margin-top:20px}
+  .final .btn-xl{max-width:520px}
+
+  .foot{margin-top:24px;background:#031222;color:#9AA9B8;padding:30px 0 40px;font-size:13.5px}
+  .foot b{color:#fff}
+  .foot span{display:block;margin-top:2px}
+  .foot p{margin-top:14px;line-height:1.6;max-width:880px}
+
+  /* ---------- Scroll cue ---------- */
+  .scroll-cue{display:flex;flex-direction:column;align-items:center;gap:8px;margin:34px auto 6px;color:var(--primary);
+    font-weight:700;font-size:14px;text-decoration:none;width:max-content}
+  .chev{display:flex;flex-direction:column;align-items:center;height:44px}
+  .chev span{display:block;width:16px;height:16px;border-right:3px solid var(--primary);border-bottom:3px solid var(--primary);
+    transform:rotate(45deg);margin-top:-5px;animation:fall 1.5s infinite}
+  .chev span:nth-child(2){animation-delay:.2s}
+  .chev span:nth-child(3){animation-delay:.4s}
+  @keyframes fall{0%{opacity:0;transform:translateY(-8px) rotate(45deg)}50%{opacity:1}100%{opacity:0;transform:translateY(8px) rotate(45deg)}}
+
+  .next{margin:10px auto 40px;max-width:760px;text-align:center;background:rgba(255,255,255,.8);
+    border:1.5px dashed #B9CCDB;border-radius:var(--radius);padding:30px 20px;color:var(--muted);font-size:15px}
+  .next b{color:var(--primary)}
+
+  /* ---------- Sticky bottom bar (no timer) ---------- */
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--surface);
+    border-top:1px solid var(--border);box-shadow:0 -10px 30px -12px rgba(3,18,34,.2)}
+  .sticky .wrap{display:flex;align-items:center;gap:14px;padding-top:12px;padding-bottom:12px}
+  .sticky b{display:block;color:var(--ink);font-size:15px;line-height:1.25}
+  .sticky small{display:block;margin-top:3px;color:var(--ink);font-size:14px;font-weight:700}
+  .sticky small em{color:var(--primary);font-style:normal;font-weight:800}
+  .sticky .btn{margin-left:auto;padding:14px 22px;font-size:16px;white-space:nowrap}
+
+  /* ---------- Entrance ---------- */
+  .rise{opacity:0;transform:translateY(16px);animation:rise .6s cubic-bezier(.2,.7,.2,1) forwards}
+  .d1{animation-delay:.05s}.d2{animation-delay:.15s}.d3{animation-delay:.25s}.d4{animation-delay:.35s}.d5{animation-delay:.45s}
+  @keyframes rise{to{opacity:1;transform:none}}
+
+  /* Mobile: eyebrow bar → headline → Dr. photo → lead → card → CTA */
+  @media (max-width:900px){
+    .hero{padding-top:22px}
+    .hero-grid{grid-template-columns:1fr;grid-template-areas:"h1" "photo" "lead" "card" "cta"}
+    .hero-panel{margin:0 12px;padding:24px 16px 22px;border-radius:24px}
+    .side{position:relative;top:0}
+    .doc-panel{grid-template-columns:1fr;gap:24px;padding:22px 16px;border-radius:24px}
+    .doc-photo{position:relative;top:0;max-width:440px;margin:0 auto}
+    .doctor .wrap,.sec .wrap{padding:0 12px}
+    .sec-panel,.faq-panel,.final{padding:28px 16px;border-radius:24px}
+    .myths{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .step,.step:nth-child(4){grid-column:auto}
+    .bonus{grid-template-columns:1fr;text-align:center;padding:22px 16px}
+    .bonus-chips{justify-content:center}
+    .photo{position:relative;top:0;margin-top:20px;border-radius:24px;aspect-ratio:1/.98}
+  }
+  @media (max-width:560px){
+    .topbar{font-size:15px;padding:11px 12px}
+    .topbar .star{display:none}
+    .stats{grid-template-columns:1fr}
+    .stat{display:grid;grid-template-columns:34px 1fr;column-gap:10px;align-items:center}
+    .stat .em{grid-row:span 2}
+    .stat b{margin-top:0}
+    .doc-cta{width:100%}
+    .card-head h2{font-size:17px}
+    .when{font-size:15px}
+    .bubble{font-size:12.5px;padding:7px 11px}
+    h1{font-size:28px}
+    .lead{font-size:16.5px}
+    .btn-xl{font-size:16.5px;padding:17px 18px}
+    .ticks li{font-size:15px}
+    .photo .tag{left:auto;right:12px;bottom:12px;padding:8px 12px}
+    .sticky b{font-size:13.5px}
+    .sticky .btn{padding:13px 16px;font-size:15px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    /* entrance effects off; the moving grid, arrows and CTA pulse stay on (core to the design) */
+    .rise{animation:none;opacity:1;transform:none}
+    .grid-bg{animation-duration:3s}
+  }
+</style>
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<div class="topbar"><span class="star">*</span> <b>For mothers</b> who feel "<span class="kn">ಮೊದಲಿನ ತರಹ ಇಲ್ಲ</span>" after delivery <span class="star">*</span></div>
+
+<main>
+<section class="hero">
+  <div class="hero-panel">
+  <div class="wrap hero-grid">
+
+    <h1 class="rise d2">Reclaim the <span class="hl-teal">agility, energy, and confidence</span> of the woman you were before pregnancy - <span class="hl-navy">without starving or following strange diet charts.</span></h1>
+
+    <div class="side rise d3">
+      <figure class="photo">
+        <span class="bubble r b1"><span class="x">✗</span>Skip rice!</span>
+        <span class="bubble l b2"><span class="x">✗</span>Walk more!</span>
+        <span class="bubble r b3"><span class="x">✗</span>Try this diet!</span>
+        <span class="bubble l b4"><span class="x">✗</span>Do squats!</span>
+        <img src="dr-amruta-cutout.webp" alt="Dr. Amruta (MBBS) listening to everyone's weight-loss advice after pregnancy" width="900" height="881">
+        <figcaption class="tag">
+          <span class="dot">MBBS</span>
+          <span><b>Dr. Amruta</b><small>Lost 10 kg after her own pregnancy</small></span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <p class="lead rise d3">Tired of forcing yourself to <u>"skip rice"</u> and <u>"just walk more"</u> on relatives' advice - only to feel heavier and more exhausted?</p>
+
+    <div class="card rise d4">
+      <div class="card-head">
+        <h2 class="kn">ಕೇವಲ 90 ನಿಮಿಷಗಳಲ್ಲಿ ಡಾ. ಅಮೃತಾ ಅವರ ವಿಶೇಷ <span class="pill6">"6 Pillars of Health"</span> ರಹಸ್ಯವನ್ನು ತಿಳಿದುಕೊಳ್ಳಿ</h2>
+      </div>
+      <ul class="ticks kn">
+        <li><span class="emo">⚖️</span>
+          <span>ನನ್ನ pregnancy ನಂತರ <b class="hl">10 kg ತೂಕ ಇಳಿಸಿಕೊಳ್ಳಲು</b> ಸಹಾಯ ಮಾಡಿದ ಅದೇ healthy habits.</span></li>
+        <li><span class="emo">🍛</span>
+          <span><b class="hl">ಪ್ರತ್ಯೇಕ diet ಅಡುಗೆ ಬೇಕಿಲ್ಲ</b> - ನಿಮ್ಮ ಇಡೀ ಕುಟುಂಬ ಮನೆಯಲ್ಲಿ ತಿನ್ನುವ ಅದೇ South Indian ಆಹಾರವೇ ಸಾಕು!</span></li>
+        <li><span class="emo">🩺</span>
+          <span>Delivery ನಂತರ ನಿಮ್ಮ ದೇಹದಲ್ಲಿ ಏನು ಬದಲಾಗಿದೆ - ಅದು <b>thyroid, PCOD ಅಥವಾ hormonal changes</b> ಎಂಬುದನ್ನು ಸರಳ ಕನ್ನಡ ಮತ್ತು Englishನಲ್ಲಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ.</span></li>
+        <li><span class="emo">👶</span>
+          <span>ನಿಮ್ಮ ಇಡೀ ದಿನ ಮಗುವಿನ ಸುತ್ತಲೇ ಕಳೆಯುತ್ತಿದ್ದರೂ, ಸುಲಭವಾಗಿ ಅನುಸರಿಸಬಹುದಾದ <b>simple habits</b>.</span></li>
+      </ul>
+    </div>
+
+    <div class="cta-zone rise d5" id="join">
+      <div class="when"><span>📅 <i class="dt">Friday, 11 Dec</i></span><span><i class="alarm">⏰</i> <i class="dt">7:00 PM IST</i></span><span>🎟️ <i class="dt">₹99 only</i></span></div>
+      <a class="btn btn-xl" href="#join">Register Now - ₹99 <span class="arr">→</span></a>
+      <div class="trust">
+        <span>MBBS Doctor-Led</span>
+        <span>No Starvation or Strange Diet Charts</span>
+        <span>Fits Around Your Baby's Routine</span>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <a class="scroll-cue" href="#reality">
+    <span>Scroll to see how it works</span>
+    <span class="chev"><span></span><span></span><span></span></span>
+  </a>
+</section>
+
+<!-- ================= Postpartum reality check ================= -->
+<section class="sec" id="reality">
+  <div class="wrap">
+    <div class="sec-panel">
+      <div class="sec-head">
+        <span class="sec-tag">The postpartum reality check</span>
+        <h2 class="sec-title">What You Were Taught vs. Why It Won't Fit You After Delivery</h2>
+        <p class="sec-sub">Traditional advice treats your postpartum body like it works the exact same way it did before pregnancy. Here is why those rules leave you stuck:</p>
+      </div>
+      <div class="myths">
+        <div class="myth">
+          <span class="tag-x">✗ What you were taught</span>
+          <p class="quote">"Skip rice completely and eat boiled or separate diet food."</p>
+          <span class="tag-ok">✓ Why it won't fit you</span>
+          <p class="kn">ಅನಗತ್ಯ ಆಹಾರ ನಿರ್ಬಂಧ ಮತ್ತು crash diet ನಿಮಗೆ ಹೊಂದುವುದಿಲ್ಲ. ಪ್ರತ್ಯೇಕ boiled food ಅಥವಾ separate ಅಡುಗೆಯ ಅಗತ್ಯವಿಲ್ಲ - ನಿಮ್ಮ ದಿನಚರಿಗೆ ಹೊಂದುವ ಪೌಷ್ಟಿಕ ಮನೆಯ ಊಟವನ್ನು ಸರಿಯಾದ portion, eating pace ಮತ್ತು meal routineನೊಂದಿಗೆ guilt ಇಲ್ಲದೆ ಸೇವಿಸುವುದೇ ನಿಜವಾದ ಪರಿಹಾರ.</p>
+        </div>
+        <div class="myth">
+          <span class="tag-x">✗ What you were taught</span>
+          <p class="quote">"Just walk more or do intense workouts to burn off the weight."</p>
+          <span class="tag-ok">✓ Why it won't fit you</span>
+          <p class="kn">ಪ್ರಸವದ ನಂತರ, ವಿಶೇಷವಾಗಿ C-section ಆಗಿದ್ದರೆ, heavy workouts ಅಥವಾ ಅತಿಯಾದ ನಡಿಗೆ ದೇಹಕ್ಕೆ ಒತ್ತಡ ತರುತ್ತದೆ. ನಿದ್ರೆ ಮತ್ತು ವಿಶ್ರಾಂತಿ ಕಡಿಮೆ ಇರುವ ಸಮಯದಲ್ಲಿ, ನಿಮ್ಮ recoveryಗೆ ಹೊಂದುವ ಸರಳ movement ನಿಂದ ನಿಧಾನವಾಗಿ ಶುರುಮಾಡುವುದು ಮತ್ತು realistic rest routine ರೂಪಿಸಿಕೊಳ್ಳುವುದು ಮುಖ್ಯ.</p>
+        </div>
+        <div class="myth">
+          <span class="tag-x">✗ What you were taught</span>
+          <p class="quote">"Your weight is stuck just because you aren't trying hard enough."</p>
+          <span class="tag-ok">✓ Why it won't fit you</span>
+          <p class="kn">ಪ್ರಸವದ ನಂತರದ ಬದಲಾವಣೆ ಕೇವಲ diet ಅಥವಾ exercise ಪ್ರಯತ್ನದ ಮೇಲೆ ಮಾತ್ರ ಅವಲಂಬಿತವಾಗಿಲ್ಲ. ಒತ್ತಡ (stress), ನಿದ್ರೆಯ ಕೊರತೆ (sleep), ಭಾವನಾತ್ಮಕ ಆಯಾಸ ಮತ್ತು ಸುತ್ತಲಿನ ವಾತಾವರಣವನ್ನು ಗಮನಿಸದಿದ್ದರೆ, ಎಷ್ಟೇ ಪ್ರಯತ್ನಿಸಿದರೂ ತೂಕ ನಿಂತಲ್ಲೇ ನಿಲ್ಲುತ್ತದೆ.</p>
+        </div>
+        <div class="myth">
+          <span class="tag-x">✗ What you were taught</span>
+          <p class="quote">"Accept feeling tired and heavy forever - or rely only on lifelong pills."</p>
+          <span class="tag-ok">✓ Why it won't fit you</span>
+          <p class="kn">ವೈದ್ಯಕೀಯ ಸಲಹೆ ಮತ್ತು ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿದ್ದರೂ, ಪ್ರತಿದಿನ ಆಯಾಸ ಮತ್ತು ಭಾರವಾದ ದೇಹದೊಂದಿಗೆ ಬದುಕಬೇಕಾಗಿಲ್ಲ. ನಿಮ್ಮ ಆಹಾರ, ಸರಳ ಚಟುವಟಿಕೆ, ಭಾವನಾತ್ಮಕ ಆರೋಗ್ಯ ಮತ್ತು ವಿಶ್ರಾಂತಿಯನ್ನು ಈ 6 pillars ಮೂಲಕ ಸರಿಪಡಿಸಿಕೊಂಡಾಗ, ಮತ್ತೆ energy ಮತ್ತು confidence ಪಡೆಯಲು ಸಾಧ್ಯ.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Why this workshop ================= -->
+<section class="sec" id="why">
+  <div class="wrap">
+    <div class="sec-panel">
+      <div class="sec-head">
+        <span class="sec-tag">Built on Dr. Amruta's 6 Pillars of Health</span>
+        <h2 class="sec-title">Why You Need This 90-Minute Workshop</h2>
+        <p class="sec-sub">Simple, doctor-guided steps for postpartum mothers - planned around your baby, family meals and everyday routine.</p>
+        <p class="sec-sub kn">ಪ್ರಸವದ ನಂತರದ ತಾಯಂದಿರಿಗಾಗಿ ಸರಳ, ವೈದ್ಯರ ಮಾರ್ಗದರ್ಶನದ ಕ್ರಮಗಳು - ನಿಮ್ಮ baby, ಮನೆಯ ಊಟ ಮತ್ತು ದಿನಚರಿಗೆ ಹೊಂದುವಂತೆ.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="step-top"><span class="num">01</span><span class="step-emo">🩺</span></div><h3>Understand Your Body</h3><p class="kn step-kn-t">ನಿಮ್ಮ ದೇಹವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ</p><p>Learn simple, useful information about postpartum health and what steps you can take next.</p><p class="kn step-kn">ಪ್ರಸವದ ನಂತರದ ಆರೋಗ್ಯದ ಬಗ್ಗೆ ಸರಳವಾಗಿ ತಿಳಿದುಕೊಂಡು, ಮುಂದೇನು ಮಾಡಬಹುದು ಎಂಬುದನ್ನು ಅರಿಯಿರಿ.</p></div>
+        <div class="step"><div class="step-top"><span class="num">02</span><span class="step-emo">🍛</span></div><h3>Family Meals, Made Practical</h3><p class="kn step-kn-t">ಮನೆಯ ಊಟವೇ ಸುಲಭ ಆಯ್ಕೆ</p><p>Use familiar South Indian foods - no complicated recipes or separate cooking required.</p><p class="kn step-kn">ಪರಿಚಿತ South Indian ಆಹಾರವನ್ನೇ ಬಳಸಿ - ಕಷ್ಟದ recipes ಅಥವಾ ಪ್ರತ್ಯೇಕ ಅಡುಗೆ ಬೇಡ.</p></div>
+        <div class="step"><div class="step-top"><span class="num">03</span><span class="step-emo">🏛️</span></div><h3>A Six-Pillar Approach</h3><p class="kn step-kn-t">ಆರು ಮುಖ್ಯ ಅಂಶಗಳ ಮಾರ್ಗದರ್ಶನ</p><p>Build small habits around what you eat, how you eat, movement, emotions, sleep and your environment.</p><p class="kn step-kn">ಏನು ತಿನ್ನುತ್ತೀರಿ, ಹೇಗೆ ತಿನ್ನುತ್ತೀರಿ, ಚಟುವಟಿಕೆ, ಭಾವನೆಗಳು, ನಿದ್ರೆ ಮತ್ತು ಸುತ್ತಲಿನ ವಾತಾವರಣ - ಈ ಆರು ವಿಷಯಗಳಲ್ಲೂ ಸಣ್ಣ ಬದಲಾವಣೆಗಳನ್ನು ಶುರುಮಾಡಿ.</p></div>
+      </div>
+      <div class="sec-cta"><a class="btn sec-btn" href="#join">Register Now - ₹99 <span class="arr">→</span></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Meet your doctor & health coach ================= -->
+<section class="doctor" id="doctor">
+  <div class="wrap">
+    <div class="doc-panel">
+      <div class="doc-photo">
+        <img src="dr-amruta-story.webp" alt="Dr. Amruta Jagadale, MBBS, smiling in her clinic" width="900" height="990" loading="lazy">
+        <div class="doc-badge"><b>Dr. Amruta Jagadale</b><small>MBBS · Doctor &amp; Health Coach</small></div>
+      </div>
+
+      <div class="doc-copy">
+        <span class="sec-tag">Meet your doctor &amp; health coach</span>
+        <h2 class="sec-title">Hi, I'm Dr. Amruta - MBBS Doctor, Health Coach &amp; a Mother Who Has Been in Your Shoes</h2>
+
+        <div class="story kn">
+          <h3>ನನ್ನ ಕಥೆ</h3>
+          <p>ನನ್ನ pregnancy ಸಮಯದಲ್ಲಿ ನನ್ನ ತೂಕ <b>70 kg</b> ಇತ್ತು. Delivery ನಂತರವೂ <b>69 kg</b> ಇತ್ತು. ಅದೇ ಸಮಯದಲ್ಲಿ ನನಗೆ 14 mm umbilical hernia ಇದೆ ಎಂದು ಗೊತ್ತಾಯಿತು. ಈಗಾಗಲೇ ಎರಡು C-section ಮತ್ತು tubectomy ಆಗಿದ್ದರಿಂದ, ಮತ್ತೊಂದು surgery ಬೇಕಾಗಬಹುದು ಎಂದು ಕೇಳಿದಾಗ ನನಗೆ ತುಂಬಾ ಕಷ್ಟವಾಯಿತು. ಮಾನಸಿಕವಾಗಿ ನಾನು ಅದಕ್ಕೆ ಸಿದ್ಧಳಿರಲಿಲ್ಲ. ಮನಸ್ಸು ಕುಗ್ಗಿತ್ತು. <q>ನನಗೇ ಯಾಕೆ ಮತ್ತೆ ಮತ್ತೆ ಹೀಗಾಗುತ್ತಿದೆ?</q> ಎಂದು ಯೋಚಿಸುತ್ತಿದ್ದೆ.</p>
+          <p>ನನ್ನ doctor ಸುಮಾರು 10 kg ತೂಕ ಕಡಿಮೆ ಮಾಡಲು ಸಲಹೆ ನೀಡಿದರು. ನಾನು ನಿಧಾನವಾಗಿ ನನ್ನ lifestyleನಲ್ಲಿ ಬದಲಾವಣೆಗಳನ್ನು ಶುರುಮಾಡಿದೆ. ನಾನು ಏನು ತಿನ್ನುತ್ತೇನೆ, ಹೇಗೆ ತಿನ್ನುತ್ತೇನೆ, ನನ್ನ activity ಮತ್ತು exercise, ಭಾವನಾತ್ಮಕ ಆರೋಗ್ಯ, ನಿದ್ರೆ ಮತ್ತು ನನ್ನ ಸುತ್ತಲಿನ ವಾತಾವರಣ - ಈ ಎಲ್ಲದರ ಮೇಲೂ ಗಮನ ಕೊಟ್ಟೆ.</p>
+          <p>ಕಾಲಕ್ರಮೇಣ <b class="mark">10 kg ತೂಕ ಕಡಿಮೆ ಮಾಡಿದೆ.</b> ನನಗೆ ಕಾಡುತ್ತಿದ್ದ hernia ನೋವು ನಿಂತಿತು. ನನ್ನ bodyಯಲ್ಲಾದ ಬದಲಾವಣೆ ನೋಡಿ ನನಗೆ ಸಂತೋಷ ಮತ್ತು ಆತ್ಮವಿಶ್ವಾಸ ಬಂತು. ಆ ಅನುಭವವೇ delivery ನಂತರದ ತಾಯಂದಿರಿಗೂ ಸಹಾಯ ಮಾಡಬೇಕು ಎಂಬ ಆಸೆ ಮೂಡಿಸಿತು.</p>
+          <p>ಅದಕ್ಕಾಗಿಯೇ ನನ್ನ ವೈಯಕ್ತಿಕ ಅನುಭವದಿಂದ ಪ್ರೇರಣೆ ಪಡೆದು, ಈ 6 pillars ಆಧಾರಿತ 90 ನಿಮಿಷಗಳ workshop ಆರಂಭಿಸಿದೆ. Crash diet ಅಥವಾ heavy workout ಒತ್ತಡವಿಲ್ಲದೆ, ಅನುಸರಿಸಲು ಸಾಧ್ಯವಾಗುವ lifestyle ಬದಲಾವಣೆಗಳತ್ತ ಇದು ಗಮನ ಕೊಡುತ್ತದೆ.</p>
+          <p class="sign">- ಡಾ. ಅಮೃತಾ ಜಗದಾಳೆ, MBBS</p>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><span class="em">🩺</span><b>MBBS Doctor</b><small>Medical + Practical Habit Coaching</small></div>
+          <div class="stat"><span class="em">⚖️</span><b>10 Kg Lost</b><small>After her own delivery</small></div>
+          <div class="stat"><span class="em">🏛️</span><b>6 Pillars</b><small>Sustainable Health Framework</small></div>
+        </div>
+
+        <p class="note kn">ನನ್ನ hernia ನೋವು ಕಡಿಮೆಯಾದದ್ದು ನನ್ನ ವೈಯಕ್ತಿಕ ಅನುಭವ. Herniaಗೆ ಸಂಬಂಧಿಸಿದ ಲಕ್ಷಣಗಳಿದ್ದರೆ ವೈದ್ಯರಿಂದ ಪರೀಕ್ಷೆ ಮತ್ತು ಸಲಹೆ ಪಡೆಯಿರಿ; ತೂಕ ಇಳಿಸುವುದು ವೈದ್ಯಕೀಯ ಚಿಕಿತ್ಸೆಗೆ ಬದಲಿಯಲ್ಲ.</p>
+
+        <a class="btn doc-cta" href="#join">Register Now - ₹99 <span class="arr">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Bonus ================= -->
+<section class="sec" id="bonus">
+  <div class="wrap">
+    <div class="sec-panel">
+      <div class="sec-head">
+        <span class="sec-tag">Included when you register</span>
+        <h2 class="sec-title">Your Free Bonus</h2>
+      </div>
+      <div class="bonus">
+        <div class="bonus-ico">🎁</div>
+        <div class="bonus-body">
+          <span class="bonus-lbl">Bonus</span>
+          <h3>7-Day Six-Pillar Postpartum Habit Tracker</h3>
+          <p>A simple daily checklist for food, eating habits, movement, emotions, sleep and home environment.</p>
+          <div class="bonus-chips"><span>🍛 Food</span><span>🍽️ Eating habits</span><span>🚶‍♀️ Movement</span><span>💛 Emotions</span><span>😴 Sleep</span><span>🏡 Home environment</span></div>
+        </div>
+        <div class="bonus-price">
+          <small>Worth</small>
+          <s>₹1854</s>
+          <b>FREE</b>
+          <small>with your ₹99 workshop</small>
+        </div>
+      </div>
+      <div class="sec-cta"><a class="btn sec-btn" href="#join">Register Now - ₹99 + Free Bonus <span class="arr">→</span></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="faq-panel">
+      <div class="sec-head">
+        <span class="sec-tag dark">Clear answers before you join</span>
+        <h2 class="sec-title">Frequently Asked Questions</h2>
+        <p class="sec-sub">Everything you need to know about Dr. Amruta's 90-Minute Workshop.</p>
+      </div>
+      <div class="faqs">
+        <details open><summary>Do I have to stop eating rice or cook separate diet meals for myself?</summary>
+          <p>No. You eat the exact same South Indian food you already cook at home for your family. We focus on practical habits, meal balance, and portions that work with your regular home meals - so you never have to starve or cook twice.</p></details>
+        <details><summary>Can I join if I have hypothyroidism or borderline thyroid/PCOD?</summary>
+          <p>Yes. Dr. Amruta is an MBBS doctor and health coach specializing in helping women with hypothyroidism, PCOD, and postpartum weight gain understand what is happening in their bodies and build safe, sustainable daily habits alongside their medical care.</p></details>
+        <details><summary>I have a baby/toddler and zero free time. Can I follow this?</summary>
+          <p>Yes. The 6 Pillars of Health approach is specifically designed around busy mothers - focusing on realistic eating, movement, sleep, and stress habits that fit into your day even when your schedule revolves around your baby.</p></details>
+        <details><summary>What language will the workshop be in?</summary>
+          <p>Simple Kannada and English, so every point is easy to understand.</p></details>
+        <details><summary>When is the workshop and how much does it cost?</summary>
+          <p>Friday, 11 Dec at 7:00 PM IST. It is a 90-minute workshop for ₹99, and the 7-Day Six-Pillar Postpartum Habit Tracker (worth ₹1854) is included free.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Final CTA ================= -->
+<section class="sec" id="final">
+  <div class="wrap">
+    <div class="final">
+      <h2>Ready to feel like yourself again?</h2>
+      <p class="kn">ಕೇವಲ 90 ನಿಮಿಷಗಳಲ್ಲಿ ಡಾ. ಅಮೃತಾ ಅವರ "6 Pillars of Health" ರಹಸ್ಯವನ್ನು ತಿಳಿದುಕೊಳ್ಳಿ</p>
+      <div class="when"><span>📅 <i class="dt">Friday, 11 Dec</i></span><span><i class="alarm">⏰</i> <i class="dt">7:00 PM IST</i></span><span>🎟️ <i class="dt">₹99 only</i></span><span>🎁 <i class="dt">Free bonus worth ₹1854</i></span></div>
+      <a class="btn btn-xl" href="#join">Register Now - ₹99 <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <b>Heal with Dr. Amruta</b>
+    <span>Doctor-Led Weight &amp; Hormone Habit Coaching · Kannada &amp; English</span>
+    <p><b>Health &amp; Wellness Disclaimer:</b> The 90-Minute Workshop provides educational guidance on nutrition, daily habits, and lifestyle management led by Dr. Amruta (MBBS). It is designed to support overall wellness alongside - and not as a replacement for - personalized medical diagnosis or prescribed thyroid/PCOD medication.</p>
+  </div>
+</footer>
+
+
+<div class="sticky">
+  <div class="wrap">
+    <div>
+      <b>90-Min Webinar with Dr. Amruta (MBBS)</b>
+      <small>📅 <i class="dt">Fri, 11 Dec</i> · <i class="alarm">⏰</i> <i class="dt">7 PM IST</i> · <em class="dt">₹99</em></small>
+    </div>
+    <a class="btn" href="#join">Register <span class="arr">→</span></a>
+  </div>
+</div>
+<script>
+  // ring every alarm clock once on arrival, then every 2 minutes
+  (function(){
+    function ring(){
+      document.querySelectorAll('.alarm').forEach(function(el){
+        el.classList.remove('ring'); void el.offsetWidth; el.classList.add('ring');
+      });
+    }
+    window.addEventListener('load', function(){ setTimeout(ring, 600); setInterval(ring, 120000); });
+  })();
+</script>
+</body>
+</html>
