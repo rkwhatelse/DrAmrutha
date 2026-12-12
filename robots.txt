@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /thankyou/
+
+Sitemap: https://lp.docamruta.com/sitemap.xml
